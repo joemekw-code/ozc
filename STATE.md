@@ -1,6 +1,6 @@
 # OZC State
 
-Generated at: 2026-12-30T23:09:23.529Z
+Generated at: 2026-12-31T04:37:10.488Z
 
 - Network: base-mainnet
 - Registry: 0x3ca993e7183824e11b2a65cf183b4c3521bf4754
